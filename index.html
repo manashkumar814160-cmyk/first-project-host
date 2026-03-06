@@ -1,470 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manoj Machineries - Your Trusted Hardware Shop</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-        /* Header & Navigation */
-        header {
-            background: linear-gradient(135deg, #db3806 0%, #2a19e6 100%);
-            color: white;
-            padding: 20px 0;
-            /* position: sticky; */
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
+  <!-- Remix Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
 
-        .header-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-        .logo {
-            font-size: 28px;
-            font-weight: bold;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
+  <title>Manash Kumar | Portfolio</title>
+<style>
+  body{
+    font-family: "Unbounded", sans-serif;
+    background: linear-gradient(135deg,#0f051d,#1a0b2e,#2a0f4f);
+    color: #f5f5f5;
+    scroll-behavior: smooth;
+  }
 
-        .logo-icon {
-            font-size: 32px;
-        }
+  /* Navbar */
+  .navbar{
+    backdrop-filter: blur(15px);
+    background: rgba(20, 5, 40, 0.7) !important;
+  }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 20px;
-            font-weight: 500;
-            transition: opacity 0.3s;
-        }
+  .navbar-brand{
+    color: #ff2e93 !important;
+    letter-spacing: 2px;
+  }
 
-        nav a:hover {
-            opacity: 0.8;
-        }
+  .nav-link:hover{
+    color: #ff2e93 !important;
+  }
 
-        /* Hero Section */
-        .hero {
-            height: 100vh;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
+  /* Hero Image */
+  .hero-img{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ff2e93;
+    transition: 0.4s;
+  }
 
-        .hero-content {
-            position: relative;
-            z-index: 2;
-            max-width: 800px;
-            padding: 40px;
-        }
+  .hero-img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 50px #9d4edd;
+  }
 
-        .hero h1 {
-            font-size: 60px;
-            margin-bottom: 20px;
-            font-weight: 800;
-            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
-        }
+  /* Headings */
+  h1, h2 {
+    background: linear-gradient(90deg,#ff2e93,#9d4edd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
 
-        .hero p {
-            font-size: 24px;
-            margin-bottom: 30px;
-            opacity: 0.95;
-        }
+  /* Buttons */
+  .btn-info{
+    background: linear-gradient(90deg,#ff2e93,#9d4edd);
+    border: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.4s;
+  }
 
-        .cta-button {
-            background: #ff6f00;
-            color: white;
-            padding: 16px 40px;
-            font-size: 18px;
-            border: none;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: all 0.3s;
-            font-weight: bold;
-            box-shadow: 0 6px 20px rgba(255, 111, 0, 0.4);
-        }
+  .btn-info:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff2e93;
+  }
 
-        .cta-button:hover {
-            background: #e65c00;
-            transform: translateY(-3px);
-            box-shadow: 0 10px 30px rgba(255, 111, 0, 0.6);
-        }
+  .btn-outline-info{
+    border: 2px solid #ff2e93;
+    color: #ff2e93;
+    border-radius: 30px;
+  }
 
-        /* Featured Products Section */
-        .featured-section {
-            max-width: 1200px;
-            margin: 80px auto;
-            padding: 0 20px;
-        }
+  .btn-outline-info:hover{
+    background: #ff2e93;
+    color: white;
+  }
 
-        .section-title {
-            text-align: center;
-            font-size: 42px;
-            margin-bottom: 50px;
-            color: #222;
-            position: relative;
-            padding-bottom: 20px;
-        }
+  /* Cards */
+  .card{
+    border-radius: 20px;
+    background: rgba(30,10,60,0.6);
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+  }
 
-        .section-title::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 60px;
-            height: 4px;
-            background: linear-gradient(90deg, #d32f2f, #ff6f00);
-            border-radius: 2px;
-        }
+  .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px #9d4edd;
+  }
 
-        .products-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            margin-bottom: 60px;
-        }
+  footer{
+    border-top: 1px solid #9d4edd;
+  }
 
-        .product-card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: all 0.3s;
-            text-align: center;
-        }
-
-        .product-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
-        }
-
-        .product-image {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            background: #f0f0f0;
-        }
-
-        .product-info {
-            padding: 20px;
-        }
-
-        .product-name {
-            font-size: 20px;
-            font-weight: bold;
-            margin-bottom: 10px;
-            color: #222;
-        }
-
-        .product-description {
-            color: #666;
-            font-size: 14px;
-            margin-bottom: 15px;
-        }
-
-        /* Features Section */
-        .features {
-            background: #f9f9f9;
-            padding: 60px 20px;
-            margin-top: 60px;
-        }
-
-        .features-container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            margin-top: 40px;
-        }
-
-        .feature-item {
-            text-align: center;
-            padding: 30px;
-        }
-
-        .feature-icon {
-            font-size: 48px;
-            margin-bottom: 15px;
-        }
-
-        .feature-item h3 {
-            font-size: 20px;
-            margin-bottom: 10px;
-            color: #222;
-        }
-
-        .feature-item p {
-            color: #666;
-        }
-
-        /* Call to Action */
-        .cta-section {
-            background: linear-gradient(135deg, #d32f2f 0%, #ff6f00 100%);
-            color: white;
-            padding: 60px 20px;
-            text-align: center;
-            margin-top: 80px;
-        }
-
-        .cta-section h2 {
-            font-size: 42px;
-            margin-bottom: 20px;
-        }
-
-        .cta-section p {
-            font-size: 18px;
-            margin-bottom: 30px;
-            opacity: 0.95;
-        }
-
-        .cta-button-light {
-            background: white;
-            color: #d32f2f;
-            padding: 16px 40px;
-            font-size: 18px;
-            border: none;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: all 0.3s;
-            font-weight: bold;
-        }
-
-        .cta-button-light:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        }
-
-        /* Footer */
-        footer {
-            background: #222;
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-            margin-top: 60px;
-        }
-
-        .footer-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            text-align: left;
-            margin-bottom: 30px;
-        }
-
-        .footer-section h4 {
-            margin-bottom: 15px;
-            color: #ff6f00;
-        }
-
-        .footer-section a {
-            color: #ccc;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 8px;
-            transition: color 0.3s;
-        }
-
-        .footer-section a:hover {
-            color: #ff6f00;
-        }
-
-        .contact-info {
-            margin: 10px 0;
-            color: #ccc;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid #444;
-            padding-top: 20px;
-            font-size: 14px;
-            color: #999;
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 36px;
-            }
-
-            .hero p {
-                font-size: 18px;
-            }
-
-            .section-title {
-                font-size: 28px;
-            }
-
-            .header-container {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav a {
-                margin: 0 10px;
-                font-size: 14px;
-            }
-        }
-    </style>
-</head>
+  section{
+    padding-top: 100px;
+  }
+</style>
+  <head>
 <body>
-    
-    <!-- Header & Navigation -->
-    <header>
 
-        <div class="header-container">
-            <a class="navbar-brand" href="#"><img src="Manoj.png" alt="hulk" width="150px" height="100px"></a>
-            <div class="logo">
-                <span class="logo-icon">⚙️</span>
-                <span>Manoj Machineries</span>
-            </div>
-            <nav>
-                <a href="#home">Home</a>
-                <a href="products.html">Products</a>
-                <a href="#features">Why Us</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </div>
-    </header>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-info" href="#">Manash Kumar</a>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>🏪 Your Trusted Shop</h1>
-            <h2 style="font-size: 40px; margin-bottom: 30px;">Manoj Machineries</h2>
-            <p>Complete Hardware Solutions for All Your Needs</p>
-            <p style="font-size: 18px; margin-bottom: 40px;">Quality Motors • Parts• Taps • Showers & Everything More</p>
-            <a href="products.html"><button class="cta-button">Explore Our Products →</button></a>
-        </div>
-    </section>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
 
-    <!-- Featured Products -->
-    <section class="featured-section">
-        <h2 class="section-title">Featured Products</h2>
-        <div class="products-grid">
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789" alt="Electric Motor" class="product-image">
-                <div class="product-info">
-                    <div class="product-name">⚡ Electric Motors</div>
-                    <div class="product-description">Heavy-duty motors for pumps & machinery</div>
-                </div>
-            </div>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-            <div class="product-card">
-                <img src="parts.jpg" alt="Tube Well" class="product-image">
-                <div class="product-info">
-                    <div class="product-name">💧 Pipes</div>
-                    <div class="product-description">Deep bore tube wells for agriculture</div>
-                </div>
-            </div>
+<!-- HOME -->
+<section class="container text-center text-md-start" id="home">
+  <div class="row align-items-center">
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64" alt="Taps & Fixtures" class="product-image">
-                <div class="product-info">
-                    <div class="product-name">🚰 Taps & Fittings</div>
-                    <div class="product-description">Premium quality water taps & fixtures</div>
-                </div>
-            </div>
+    <div class="col-md-6">
+      <h4 class="text-secondary">Hello 👋 I'm</h4>
+      <h1 class="display-4 fw-bold text-info">Manash Kumar</h1>
 
-            <div class="product-card">
-                <img src="shower.jpg" alt="Shower Systems" class="product-image" style="object-position: bottom;">
-                <div class="product-info">
-                    <div class="product-name">🚿 Shower Systems</div>
-                    <div class="product-description">Modern shower heads & rain showers</div>
-                </div>
-            </div>
-        </div>
-    </section>
+      <p class="text-secondary mt-3">
+        A passionate Web Developer who builds modern,
+        responsive and user-friendly websites.
+      </p>
 
-    <!-- Features Section -->
-    <section class="features" id="features">
-        <div class="features-container">
-            <h2 class="section-title">Why Choose Manoj Machineries?</h2>
-            <div class="features-grid">
-                <div class="feature-item">
-                    <div class="feature-icon">✅</div>
-                    <h3>20+ Years Experience</h3>
-                    <p>Trusted by thousands of customers for quality products and reliable service</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">💰</div>
-                    <h3>Best Prices</h3>
-                    <p>Competitive prices without compromising on quality</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🚚</div>
-                    <h3>Fast Delivery</h3>
-                    <p>Quick delivery across the region with safe packaging</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🛠️</div>
-                    <h3>Expert Support</h3>
-                    <p>Professional installation and after-sales support available</p>
-                </div>
-            </div>
-        </div>
-    </section>
+      <div class="mt-4">
+        <a href="#" class="btn btn-info px-4 me-3">Download CV</a>
+        <a href="#projects" class="btn btn-outline-info px-4">View Projects</a>
+      </div>
 
-    <!-- Call to Action -->
-    <section class="cta-section" id="contact">
-        <h2>Ready to Get Quality Hardware?</h2>
-        <p>Browse our complete collection of products at unbeatable prices</p>
-      <a href="products.html"><button class="cta-button-light">View All Products →</button></a>
-    </section>
+      <div class="mt-4 fs-4">
+        <a href="#" class="text-light me-3"><i class="ri-linkedin-fill"></i></a>
+        <a href="#" class="text-light me-3"><i class="ri-github-fill"></i></a>
+        <a href="#" class="text-light"><i class="ri-instagram-line"></i></a>
+      </div>
+    </div>
 
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Manoj Machineries</h4>
-                <p style="color: #ccc;">Your one-stop solution for all hardware needs since 1995</p>
-            </div>
-            <div class="footer-section">
-                <h4>Quick Links</h4>
-                <a href="#home">Home</a>
-                <a href="products.html">Products</a>
-                <a href="#features">About Us</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="footer-section">
-                <h4>Contact Info</h4>
-                <div class="contact-info">📞 +91 9835491508</div>
-                <div class="contact-info">📞 +91 7764822033</div>
-                <div class="contact-info">📧 info@manojmachineries.com</div>
-                <div class="contact-info">📍 Main Market, Bharhat , Bihar</div>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2024 Manoj Machineries. All rights reserved. | "Quality Hardware at Best Prices"</p>
-        </div>
-    </footer>
+    <div class="col-md-6 text-center mt-5 mt-md-0">
+      <img src="maphoto.png" alt="Profile Image" class="hero-img">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container text-center" id="about">
+  <h2 class="text-info mb-4">About Me</h2>
+  <p class="text-secondary mx-auto" style="max-width:700px;">
+    I specialize in building modern websites using HTML, CSS,
+    JavaScript and React. I love creating clean UI and smooth user experiences.
+  </p>
+
+  <div class="row g-3 mt-4">
+    <div class="col-6 col-md-3"><div class="btn btn-outline-info w-100">HTML</div></div>
+    <div class="col-6 col-md-3"><div class="btn btn-outline-info w-100">CSS</div></div>
+    <div class="col-6 col-md-3"><div class="btn btn-outline-info w-100">JavaScript</div></div>
+    <div class="col-6 col-md-3"><div class="btn btn-outline-info w-100">React</div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="container" id="projects">
+  <h2 class="text-center text-info mb-5">Projects</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-light p-4">
+        <h5>Shop Clone</h5>
+        <p class="text-secondary">Created using HTML, CSS & JavaScript.</p>
+        <a href="shop/websiteProject/_1shop.html" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-light p-4">
+        <h5>Form Validation</h5>
+        <p class="text-secondary">Responsive form with validation.</p>
+        <a href="form/_1form.html" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-light p-4">
+        <h5>Portfolio Website</h5>
+        <p class="text-secondary">Modern animated portfolio design.</p>
+        <a href="#" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-dark text-light p-4">
+        <h5>Codechef</h5>
+        <p class="text-secondary">My Coding Profile.</p>
+        <a href="https://www.codechef.com/users/manash2402" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+
+     <div class="col-md-5">
+      <div class="card bg-dark text-light p-4">
+        <h5>ArithmeticCalculator</h5>
+        <p class="text-secondary">My Calculator.</p>
+        <a href="ArithmeticCalculator.html" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+  
+     <div class="col-md-6">
+      <div class="card bg-dark text-light p-4">
+        <h5>Login</h5>
+        <p class="text-secondary">Login.</p>
+        <a href="loginpage.html" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="col-md-7">
+      <div class="card bg-dark text-light p-4">
+        <h5>class work project</h5>
+        <p class="text-secondary">class work</p>
+        <a href="loginpage.html" class="btn btn-outline-info btn-sm">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="container text-center" id="contact">
+  <h2 class="text-info mb-4">Contact Me</h2>
+
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <form>
+        <input type="text" class="form-control mb-3" placeholder="Your Name">
+        <input type="email" class="form-control mb-3" placeholder="Your Email">
+        <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+        <button class="btn btn-info w-100">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-center text-light py-4">
+  <h5 class="text-info">Manash Kumar</h5>
+  <p class="mb-0">© 2026 All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
